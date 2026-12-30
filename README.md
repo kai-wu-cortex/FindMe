@@ -24,7 +24,7 @@
 
 ## 试试这样搜
 
-按 <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>空格</kbd> 或点菜单栏的放大镜。
+按 <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>空格</kbd> 或点菜单栏的放大镜。右键点击放大镜，可以设置全局快捷键、查看版本或打开微信打赏码。
 
 | 输入示例 | 查找目标 |
 | --- | --- |
@@ -75,7 +75,15 @@ shasum -a 256 -c FindMe-macOS-arm64.dmg.sha256
 - [AirSIM](https://github.com/kai-wu-cortex/AirSIM) 让 iPhone 接收安卓手机上的来电和短信。
 - [RemotePilot](https://remotepilot.site) 让你用 Siri Remote 遥控 Mac。
 
-如果 FindMe 帮你找回了重要的文件，可以点 **微信打赏** 请小吴喝杯咖啡，也可以从 **帮助 → 支持开发…** 直接打开。打赏完全自愿，不影响搜索功能。
+### 微信打赏
+
+右键点击 Mac 顶部菜单栏的放大镜，选择 **微信打赏…**，就能直接看到二维码。使用触控板时，也可以按住 <kbd>Control</kbd> 点击放大镜。
+
+<p align="center">
+  <img src="assets/menu.webp" width="179" alt="FindMe 的右键菜单，微信打赏位于全局快捷键下方">
+</p>
+
+打赏码随应用保存在本机。点 **完成**、按 <kbd>Esc</kbd> 或 <kbd>⌘W</kbd> 关闭窗口。你仍可从「关于 FindMe」或「帮助 → 支持开发…」进入。打赏完全自愿，所有搜索功能均可免费使用。
 
 <details>
 <summary>查看「关于 FindMe」窗口</summary>
