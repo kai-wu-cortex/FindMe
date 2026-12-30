@@ -42,7 +42,7 @@
 3. 在访达中推出 FindMe 磁盘映像，从「应用程序」打开 FindMe。
 
 <p align="center">
-  <img src="assets/install.webp" width="620" alt="实际安装窗口，左边是 FindMe，箭头指向右边的 Applications 文件夹">
+  <img src="assets/install.webp" width="620" alt="黑白点阵安装窗口，沿着箭头把左侧的 FindMe 拖入右侧的 Applications 文件夹">
 </p>
 
 > **首次打开** · 当前版本采用本机临时签名，尚未通过 Apple 公证。若 macOS 提示无法验证开发者，请先核对下载来源和校验值。确认可信后，可按 [Apple 的说明](https://support.apple.com/zh-cn/102445) 在「系统设置 → 隐私与安全性」中选择「仍要打开」。
@@ -66,6 +66,28 @@ shasum -a 256 -c FindMe-macOS-arm64.dmg.sha256
 - **文件名** · 默认索引启动磁盘上有权限访问的文件和目录。下次打开会复用已有索引，同步应用退出期间的变化。可另行添加外接盘和已挂载的 NAS，断开后仍能查询已保存的文件名。
 - **文档内容** · 首次启动会在后台为支持的文档建立本地语义索引。支持可提取文字的 PDF、DOCX、XLSX、PPTX 和常见文本文件。长文档会抽取部分内容，图片和扫描件没有 OCR。可在「索引 → 本地语义索引」中暂停、限定文件夹或清除索引。
 - **本机数据** · 搜索历史、路径和语义向量保存在 Mac 上。搜索本地文件可以离线使用。只有手动连接 MCP 客户端后，它才能通过 FindMe 查询指定范围内的结果。
+
+## 关于 FindMe
+
+在搜索起始页点左下角的 **FindMe**，或在菜单栏选择 **FindMe → 关于 FindMe**，可以查看版本、访问 GitHub 和了解小吴的其他作品。
+
+- [Touch Bar Lab](https://github.com/kai-wu-cortex/touchbar) 把 Touch Bar 放到 Mac 屏幕上。
+- [AirSIM](https://github.com/kai-wu-cortex/AirSIM) 让 iPhone 接收安卓手机上的来电和短信。
+- [RemotePilot](https://remotepilot.site) 让你用 Siri Remote 遥控 Mac。
+
+如果 FindMe 帮你找回了重要的文件，可以点 **微信打赏** 请小吴喝杯咖啡，也可以从 **帮助 → 支持开发…** 直接打开。打赏完全自愿，不影响搜索功能。
+
+<details>
+<summary>查看「关于 FindMe」窗口</summary>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.webp">
+    <img src="assets/about.webp" width="502" alt="关于 FindMe 窗口中的版本号、其他作品和微信打赏入口">
+  </picture>
+</p>
+
+</details>
 
 ---
 
