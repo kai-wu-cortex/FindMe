@@ -8,12 +8,12 @@
 <p align="center">
   <a href="https://github.com/kai-wu-cortex/FindMe/releases/latest/download/FindMe-macOS-arm64.dmg"><img src="assets/download.png" width="218" height="52" alt="下载 FindMe DMG，适用于搭载 Apple 芯片的 Mac"></a>
   <br>
-  <sub>macOS 14 及以上 · Apple 芯片 · 简体中文 · <a href="https://github.com/kai-wu-cortex/FindMe/releases/latest">版本说明</a> · <a href="#安装">未公证，查看安装指南</a></sub>
+  <sub>macOS 14+ · Apple 芯片 · <a href="https://github.com/kai-wu-cortex/FindMe/releases/latest">版本说明</a> · <a href="#安装">安装指南（未公证）</a></sub>
 </p>
 
 ## 忘了文件名，还记得它讲什么
 
-在这组示例里，搜 **「上周那份无人机电池说明」**，就能找到名字里没有「电池」的 `BH-42_CN.pdf`。在意图图谱里选中「低温存放」，就能看到相关文件。点右侧的匹配原文，直接翻到第 3 页。
+示例中的说明书名叫 `BH-42_CN.pdf`。输入 **「上周那份无人机电池说明」**，在图谱中选「低温存放」，就能找到这份文件。点右侧的匹配原文，直接翻到第 3 页。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/search-dark.webp">
@@ -24,14 +24,14 @@
 
 ## 试试这样搜
 
-按 <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>空格</kbd> 唤起 FindMe，或点菜单栏的放大镜。
+按 <kbd>⌃</kbd> <kbd>⌥</kbd> <kbd>空格</kbd> 或点菜单栏的放大镜。
 
-| 还记得什么 | 可以输入 | 用法 |
-| --- | --- | --- |
-| 名字里有「报价表」 | `bjb` 或 `baojia` | 用拼音首字母或全拼查中文文件名 |
-| 是一份报告 | `报告 ext:pdf;docx !副本` | 限定格式，排除名字带「副本」的文件 |
-| 只记得时间和位置 | `上周下载的报价表` | 按时间、目录和文件类型缩小范围 |
-| 文件里写过什么 | `客户的价格清单` | 按 ⌘⇧F 切到「按描述找」，匹配已索引的正文 |
+| 输入示例 | 查找目标 |
+| --- | --- |
+| `bjb` 或 `baojia` | 用拼音首字母或全拼找「报价表」 |
+| `报告 ext:pdf !副本` | 名称中含「报告」且不含「副本」的 PDF |
+| `上周下载的报价表` | 按时间、下载目录和表格格式缩小范围 |
+| `客户的价格清单` | 按 ⌘⇧F 切到「按描述找」，匹配已索引的正文 |
 
 选中结果后，按 **空格** 快速查看，按 **⌘回车** 在访达中显示，按 **⌘L** 给文件加一条自己的描述。描述保存在本机，不修改原文件。
 
